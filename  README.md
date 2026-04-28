@@ -1,0 +1,1 @@
+ArguGen is a multi-agent debate system where AI agents argue, critique, and judge technical decisions.
